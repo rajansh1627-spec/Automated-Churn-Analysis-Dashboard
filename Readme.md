@@ -1,4 +1,4 @@
-# Churn Analysis Dashboard: Python & Power BI Integration
+Automated-Churn-Analysis-Dashboard
 
 ## 📌 Project Overview
 This project provides a deep dive into customer retention and revenue loss through a **Churn Analysis Dashboard**. The project follows a modern data engineering and analytics workflow: using **Python** for automated data cleaning and transformation, followed by **Power BI** for high-level data visualization and insight generation.
